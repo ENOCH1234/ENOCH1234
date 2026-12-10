@@ -36,7 +36,6 @@ I also hold a **First Class B.Sc. in Computer Science (Department Best Graduatin
 ⛓️  Blockchain Engineer     - SolaNaira (Solana dApp)         (2025 - Present)
 ```
 
-
 ---
 
 ## 🧠 Core Technical Stack
