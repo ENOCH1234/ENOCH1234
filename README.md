@@ -5,6 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Senior+PHP+%2F+Laravel+Engineer;Full-Stack+%26+Blockchain+Developer;NLP+%26+AI+Researcher;Founder+%40+Knopee+Digital+Services" alt="Typing SVG" />
 </a>
 
+
 <br/>
 
 <a href="https://enocholayode.com"><img src="https://img.shields.io/badge/Website-enocholayode.com-3b82f6?style=flat-square&logo=googlechrome&logoColor=white" /></a>
